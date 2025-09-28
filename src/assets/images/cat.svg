@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Cat body -->
+  <ellipse cx="100" cy="130" rx="45" ry="35" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+
+  <!-- Cat head -->
+  <circle cx="100" cy="80" r="40" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+
+  <!-- Cat ears -->
+  <path d="M 70 50 L 80 70 L 90 50 Z" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+  <path d="M 110 50 L 120 70 L 130 50 Z" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+
+  <!-- Inner ears -->
+  <path d="M 75 55 L 80 65 L 85 55 Z" fill="#FFB366"/>
+  <path d="M 115 55 L 120 65 L 125 55 Z" fill="#FFB366"/>
+
+  <!-- Cat eyes -->
+  <ellipse cx="88" cy="75" rx="8" ry="12" fill="#000"/>
+  <ellipse cx="112" cy="75" rx="8" ry="12" fill="#000"/>
+
+  <!-- Eye pupils -->
+  <ellipse cx="88" cy="75" rx="3" ry="8" fill="#4CAF50"/>
+  <ellipse cx="112" cy="75" rx="3" ry="8" fill="#4CAF50"/>
+
+  <!-- Eye highlights -->
+  <circle cx="90" cy="70" r="2" fill="#FFF"/>
+  <circle cx="114" cy="70" r="2" fill="#FFF"/>
+
+  <!-- Cat nose -->
+  <path d="M 95 85 L 100 90 L 105 85 Z" fill="#FF69B4"/>
+
+  <!-- Cat mouth -->
+  <path d="M 100 90 Q 95 95 90 92" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M 100 90 Q 105 95 110 92" stroke="#333" stroke-width="2" fill="none"/>
+
+  <!-- Cat whiskers -->
+  <line x1="60" y1="80" x2="85" y2="82" stroke="#333" stroke-width="2"/>
+  <line x1="60" y1="88" x2="85" y2="88" stroke="#333" stroke-width="2"/>
+  <line x1="115" y1="82" x2="140" y2="80" stroke="#333" stroke-width="2"/>
+  <line x1="115" y1="88" x2="140" y2="88" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat legs -->
+  <ellipse cx="75" cy="155" rx="8" ry="15" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+  <ellipse cx="95" cy="155" rx="8" ry="15" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+  <ellipse cx="105" cy="155" rx="8" ry="15" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+  <ellipse cx="125" cy="155" rx="8" ry="15" fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+
+  <!-- Cat paws -->
+  <circle cx="75" cy="168" r="6" fill="#D67326"/>
+  <circle cx="95" cy="168" r="6" fill="#D67326"/>
+  <circle cx="105" cy="168" r="6" fill="#D67326"/>
+  <circle cx="125" cy="168" r="6" fill="#D67326"/>
+
+  <!-- Cat tail -->
+  <path d="M 145 125 Q 160 120 170 135 Q 175 150 165 160 Q 155 165 150 155"
+        fill="#FF8C42" stroke="#D67326" stroke-width="2"/>
+
+  <!-- Cat belly -->
+  <ellipse cx="100" cy="135" rx="25" ry="20" fill="#FFB366"/>
+</svg>
